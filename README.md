@@ -40,6 +40,25 @@ PersonalFinanceAnalytics/
 * GUI using Tkinter
 * Web app using Streamlit
 
+## Screenshots
+
+### Main Menu
+
+![Main Menu](screenshots/main_menu.png)
+
+### View Expenses
+
+![Expenses](screenshots/expenses_view.png)
+
+### Expense Distribution
+
+![Pie Chart](screenshots/pie_chart.png)
+
+### Expenses by Category
+
+![Bar Chart](screenshots/bar_chart.png)
+
+
 ## Author
 
 Arathi S
